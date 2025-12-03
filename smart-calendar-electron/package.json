@@ -1,0 +1,25 @@
+{
+  "name": "smart-calendar-electron",
+  "version": "0.1.0",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm:watch-react\" \"electron .\"",
+    "watch-react": "vite",
+    "build-react": "vite build",
+    "start": "electron .",
+    "package-win": "electron-builder --win"
+  },
+  "dependencies": {
+    "auto-launch": "^5.0.5",
+    "electron": "^25.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "concurrently": "^7.0.0",
+    "vite": "^5.0.0",
+    "electron-builder": "^24.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}
